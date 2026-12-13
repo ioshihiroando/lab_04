@@ -50,7 +50,7 @@ def merge_sort(items: list[int]) -> list[int]:
             result.append(left[left_index])
             left_index += 1
         else:
-            result.append((right[right_index]))
+            result.append(right[right_index])
             right_index += 1
     if left_index >= len(left):
         result.extend(right[right_index:])
